@@ -10,7 +10,7 @@
     { "color": "#ffffff", "media": "(prefers-color-scheme: light)" },
     { "color": "#000000", "media": "(prefers-color-scheme: dark)" }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#ff6a40",
   "icons": [
     {
       "src": "icon-512.png",
