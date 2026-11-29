@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "我的账本",
-  "short_name": "账本",
+  "name": "招商银行",
+  "short_name": "招商银行",
   "description": "银行账本查询与薪资记录",
   "lang": "zh-CN",
   "dir": "ltr",
