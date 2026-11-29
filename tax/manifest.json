@@ -2,8 +2,6 @@
   "name": "收入纳税明细",
   "short_name": "纳税明细",
   "description": "收入纳税明细查询与记录",
-  "lang": "zh-CN",
-  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,8 +9,6 @@
   "orientation": "portrait",
   "background_color": "#f8f8f8",
   "theme_color": "#ffffff",
-  "categories": ["finance", "productivity"],
-  "prefer_related_applications": false,
   "icons": [
     {
       "src": "icon-512.png",
