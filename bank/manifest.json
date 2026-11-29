@@ -1,0 +1,17 @@
+{
+  "name": "银行页面",
+  "short_name": "银行页",
+  "description": "银行页面查询与记录",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
