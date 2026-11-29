@@ -5,11 +5,13 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
   "background_color": [
     { "color": "#ffffff", "media": "(prefers-color-scheme: light)" },
     { "color": "#000000", "media": "(prefers-color-scheme: dark)" }
   ],
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "icon-512.png",
